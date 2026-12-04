@@ -3,7 +3,7 @@ body {
     padding: 16px;
     min-height: 100vh;
     box-sizing: border-box;
-    background-image: url("../humanA.jpg");
+    background-image: url("humanA.jpg");
     background-size: cover;
     background-position: 50% 30px;
     background-repeat: no-repeat;
