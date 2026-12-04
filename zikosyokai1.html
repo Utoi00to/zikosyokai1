@@ -1,0 +1,53 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <meta http-equiv="Content-Security-Policy" content="default-src * data: gap: content: https://ssl.gstatic.com; style-src * 'unsafe-inline'; script-src * 'unsafe-inline' 'unsafe-eval'">
+    <script src="cordova.js"></script>
+    <script src="components/loader.js"></script>
+    <link rel="stylesheet" href="components/loader.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script>
+        document.addEventListener("deviceready", onDeviceReady, false);
+        function onDeviceReady() {
+            console.log("Monaca is ready");
+        }
+
+        dd = new Date();
+document.write(dd.toLocaleString());
+
+    </script>
+</head>
+<body>
+    <h1>自己紹介</h1>
+    <div class="star">★</div>
+    <div class="shikaku">
+        <botton class="info-box box1" onclick="toggleBox(this,'名前<br>↑クリック','峯松ひなの')">
+            名前<br><span class="blue-text">↑クリック</span>
+        </botton>
+
+        <botton class="info-box box2" onclick="toggleBox(this,'趣味<br>↑クリック','ゲーム')">
+            趣味<br><span class="blue-text">↑クリック</span>
+        </botton>
+
+        <botton class="info-box box3" onclick="toggleBox(this,'バイト<br>↑クリック','塾講師')">
+            バイト<br><span class="blue-text">↑クリック</span>
+        </botton>
+
+    <script>
+        function toggleBox(element, defaultText, activeText){
+            element.classList.toggle("active");
+            if (element.classList.contains("active")){
+                element.textContent=activeText;
+            }else{
+                element.innerHTML=defaultText;
+            }
+        }
+    </script>
+
+
+
+  
+</body>
+</html>
